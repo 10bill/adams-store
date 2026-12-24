@@ -1,0 +1,20 @@
+Déposez ici les photos des produits.
+
+Nom du fichier = slug du produit + .jpg
+Exemples :
+  iphone-15.jpg
+  iphone-16-pro-max.jpg
+  coque-silicone.jpg
+  etui-portefeuille.jpg
+
+La liste des slugs est dans data/catalog.js (champ "slug").
+Tant qu'une photo n'existe pas, le site affiche un dessin de téléphone à la place.
+
+Conseils pour de belles photos :
+  - format carré, fond blanc, JPG, 1000 pixels de côté environ ;
+  - une photo par couleur : dans /admin/produits, ligne de la couleur, ajoutez le chemin
+    après le code couleur (ex. "Bleu | #a9c2d6 | /images/products/iphone-15-bleu.jpg").
+    Le client voit alors la photo changer quand il choisit la couleur.
+
+Photos de l'écran d'accueil (iPhone détourés, fond transparent) : dossier public/images/hero/,
+liste à modifier dans lib/constants.js (HERO_SLIDES).
