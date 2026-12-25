@@ -12,8 +12,8 @@ export const dynamic = "force-dynamic";
 export default async function HomePage() {
   let phones = await listProducts({ type: "iphone", featured: true, limit: 4 });
   if (!phones.length) phones = await listProducts({ type: "iphone", limit: 4 });
-  let cases = await listProducts({ type: "case", featured: true, limit: 4 });
-  if (!cases.length) cases = await listProducts({ type: "case", limit: 4 });
+  let cases = await listProducts({ type: "case", featured: true, limit: 6 });
+  if (!cases.length) cases = await listProducts({ type: "case", limit: 6 });
   const models = await getIphoneModelNames();
 
   // Écran d'accueil : les photos de HERO_SLIDES dont le produit existe dans la base (prix lu en base).
@@ -126,7 +126,7 @@ export default async function HomePage() {
               <h2>Coques les plus demandées</h2>
               <Link className="link-more" href="/coques">Toutes les coques</Link>
             </div>
-            <Reveal className="grid" stagger>
+            <Reveal className="grid three" stagger>
               {cases.map((p) => <ProductCard key={p._id} product={p} />)}
             </Reveal>
           </div>
